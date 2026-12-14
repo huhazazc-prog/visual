@@ -12,3 +12,8 @@ jobs:
       - run: gradle build --no-daemon
       - uses: actions/upload-artifact@v4
         with: { name: ClientName, path: mod/build/libs/ClientName.jar }
+- name: Upload Artifact
+  uses: actions/upload-artifact@v4
+  with:
+    name: mod-jar
+    path: build/libs/*.jar
